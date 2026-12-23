@@ -2,10 +2,10 @@
   "alt": "Graphical abstract. Which part of a map needs another observation?. Gate passes: region split disjoint; import duplication identified Audit mission (initial hidden feature error 48 all regions / 17 held-out): Held-out future-edit prediction (19 actual future edits over 6 regions):. Scope: Publish a map of uncertainty and observation age. Repeated imports can create spurious consensus. A later edit informs a model of editing, while physical accuracy needs independent checks.",
   "category": "Spatial knowledge",
   "components": {
+    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
     "scripts/illustrate.py": "ab8c2eb6fe1b34679ebb71f5356ce0d434910f056100fa8f578f4cd90b7ffd60",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "232450b8bdcfd24b769bf0d1d17c1cdd03304dc6f3fc245aa70b01b77f2e614f",
-    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
     "tests/test_publication.py": "a0b3da7a5c3e1c05b00799277b77a16dceaa7e27bb70d517fc7151361a826b17"
   },
   "heading": "Which part of a map needs another observation?",

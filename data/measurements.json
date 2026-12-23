@@ -1608,7 +1608,7 @@
         "Synthetic 12-region grid, 6 features per region and 30-day edit window; no OpenStreetMap extract, history interval or contributor records were downloaded.",
         "Audit truth and future edit counts come from a synthetic process, not field survey or independent map audit.",
         "One survey hour audits a whole region; no travel cost, partial feature observation or editor behavior model.",
-        "Repeated imports model source dependence only; physical accuracy remains deferred without an independent audit source."
+        "Repeated imports model source dependence only; physical accuracy Remains out of scope without an independent audit source."
       ],
       "observation_model": {
         "dedup_evidence": "local event count + distinct import_id count per region",
@@ -1642,7 +1642,7 @@
       },
       "release_boundary": "Local exploratory synthetic map-edit/audit pilot only. No remote writes, publication, merge or deposit. No physical map-accuracy claim; repeated imports can create spurious consensus and a later edit only informs a model of editing.",
       "schema": "maps-pilot-protocol/v1",
-      "study": "Deferred Study 22: Collaborative maps and spatial memory",
+      "study": "GNN Research Study 22: Collaborative maps and spatial memory",
       "survey_policies": {
         "budgets": {
           "all_regions": 5,
@@ -1659,9 +1659,9 @@
     "analysis.json": "bab3514798665008abeef587e16acf5eb84a2d30e9880f09a826235225ac5c5f",
     "map-data.json": "88ab377ea3578494b2f75e2ccd6ff68063f0bb8c83f6b2030fb12ad57d742b1a",
     "mission-results.json": "69a037f7ab3bd967910ccacb7a9aaea2876dcd8fc81852af8dd10092077a570f",
-    "protocol.json": "4ae40eb3f2b6354ce05ec2107bfacba98b140035180a534b93b3eb7741b96f24"
+    "protocol.json": "0a0cad4411aaf7db8dcf3eadf6689b9ffe435ed3f27afed21103275adb871964"
   },
-  "evidence_manifest_sha256": "d9ee7acd38558f10f84d1cb2e382da9efc2bac5ad456b21cc329187ec22ee481",
+  "evidence_manifest_sha256": "3a54bb9e7dc6c083f8f23bc4b67a4b3d5737bfa34ecaf30612f38d032bec7f83",
   "study": 22,
   "title": "Collaborative maps and spatial memory"
 }

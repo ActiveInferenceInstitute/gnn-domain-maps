@@ -1,1 +1,1 @@
-"""Local exploratory pilot for Deferred Study 22 (collaborative maps)."""
+"""Local exploratory pilot for GNN Research Study 22 (collaborative maps)."""

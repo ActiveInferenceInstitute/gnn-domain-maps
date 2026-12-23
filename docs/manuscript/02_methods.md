@@ -20,8 +20,8 @@
   held-out budgets correct 10 (oldest), 9 (uncertainty), 8 (density). Raw edit
   density is misled by duplicated imports; no single policy dominates both
   universes.
-- **Deferred:** real OpenStreetMap extract/history, contributor and import
+- **Out of scope:** real OpenStreetMap extract/history, contributor and import
   metadata, independent physical audit truth, travel-time survey costs and
   editor behavior.
 - **Boundary:** synthetic protocol only; no remote/public/archive action; prior
-  receipts preserved; physical map accuracy remains deferred.
+  receipts preserved; physical map accuracy Remains out of scope.

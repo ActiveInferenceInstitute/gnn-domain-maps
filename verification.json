@@ -4,34 +4,33 @@
     "sha256": "bab3514798665008abeef587e16acf5eb84a2d30e9880f09a826235225ac5c5f"
   },
   "code_files_sha256": {
-    "map_study/__init__.py": "12cfd565f25f73303d1118d6ef51c20824c7dba3e1fe4ccfdeeb72cf9eb344a1",
+    "map_study/__init__.py": "4861230a4b04276044818d2ed5ae70bfe9c2c1632d0f18e16e6d68af81379626",
     "map_study/core.py": "4614d230d40f3af1540b5104bae11970a3ffe125eb8fdb1090a291807d78edb8",
-    "map_study/study.py": "e55b928a181f70a09cb8f074a500ebc2872e221cd51e49898002bc255febfeda",
-    "run.sh": "f93a3c2c2694be61124b9c620aa5e3b8e099a56e76e9caf59ce10fa34bad6467",
+    "map_study/study.py": "d96c2546ab228bb4c1b7abad939dd5597c7349a7424870013d6903be2e1029be",
+    "run.sh": "87e6dc786b83480c9e3cb7a0c6e8f9011f947e1c5d796ecf355049e866dc290f",
     "tests/test_core.py": "fe46d55e54c8098843ab69a537587237568e8e6a951a9801c2abd4849fd61afb",
     "tests/test_study.py": "3082b4ceaac42d4f0839317aee9dce037716e42e156a6d283ad75d003e92dc64"
   },
-  "deferred_rank": 22,
   "evidence": {
     "files_sha256": {
       "analysis.json": "bab3514798665008abeef587e16acf5eb84a2d30e9880f09a826235225ac5c5f",
       "map-data.json": "88ab377ea3578494b2f75e2ccd6ff68063f0bb8c83f6b2030fb12ad57d742b1a",
       "mission-results.json": "69a037f7ab3bd967910ccacb7a9aaea2876dcd8fc81852af8dd10092077a570f",
-      "protocol.json": "4ae40eb3f2b6354ce05ec2107bfacba98b140035180a534b93b3eb7741b96f24",
-      "report.md": "81c857447df54f47cc83b05a94d8fd6b66c2f88784984a9af5e82535334e0ef0"
+      "protocol.json": "0a0cad4411aaf7db8dcf3eadf6689b9ffe435ed3f27afed21103275adb871964",
+      "report.md": "5d5ea4daad07ef507ab88efb3c764a40f40496ae50c6c0b9a9643b561022f6bc"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "bcc9ac75d3c497a3c5d7fad72c162ce1aaa317b409d9ca203b9cc00b2ea689d1",
+    "manifest_sha256": "3a54bb9e7dc6c083f8f23bc4b67a4b3d5737bfa34ecaf30612f38d032bec7f83",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 5,
       "log": "verification/replay.log",
-      "log_sha256": "afc09d85b37db199e71572fb2a92484ec5d44b2297509ca30497ff4aa6a6a0e6",
+      "log_sha256": "97d9281b38d9f959da33831f83d9bf1c2320817f473d9fab0aeb62bf44ca0461",
       "ok": true,
       "replayed_files": 5
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "9089546be8df588d06b517d893bd1d3c248313cea89e012d0e6f62d6f3c24ace"
+    "study_run_log_sha256": "3b6439929a1ea02a6a0d7ac1ec7fb1de5ee869fb19339c65730fb703a0b46c5e"
   },
   "gate_checks": {
     "audit_accounting_closed": true,
@@ -48,10 +47,10 @@
     "total_feature_mismatches": 48
   },
   "id": "22",
-  "name": "gnn-deferred-22-maps",
+  "name": "gnn-domain-maps",
   "protocol": {
     "file": "evidence/protocol.json",
-    "sha256": "4ae40eb3f2b6354ce05ec2107bfacba98b140035180a534b93b3eb7741b96f24"
+    "sha256": "0a0cad4411aaf7db8dcf3eadf6689b9ffe435ed3f27afed21103275adb871964"
   },
   "python": "3.13.18",
   "release": {
@@ -61,12 +60,13 @@
     "state": "local exploratory candidate, unreleased",
     "uploaded": false
   },
-  "schema": "gnn-deferred-study-verification/v1",
+  "research_rank": 22,
+  "schema": "gnn-research-study-verification/v1",
   "stage": "exploratory-local-pilot",
   "study_metadata": {
     "date": "2026-12-22",
     "release_boundary": "Local exploratory synthetic map-edit/audit pilot only. No remote writes, publication, merge or deposit. No physical map-accuracy claim; repeated imports can create spurious consensus and a later edit only informs a model of editing.",
-    "study": "Deferred Study 22: Collaborative maps and spatial memory"
+    "study": "GNN Research Study 22: Collaborative maps and spatial memory"
   },
   "test_runs": {
     "Python 3.13.18": {
@@ -82,8 +82,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "916902f1a5979909575df645e4912ca52df6751e0a92b18d55cb39e19fc48517",
-    "verification/replay.log": "afc09d85b37db199e71572fb2a92484ec5d44b2297509ca30497ff4aa6a6a0e6",
-    "verification/study.log": "9089546be8df588d06b517d893bd1d3c248313cea89e012d0e6f62d6f3c24ace",
+    "verification/replay.log": "97d9281b38d9f959da33831f83d9bf1c2320817f473d9fab0aeb62bf44ca0461",
+    "verification/study.log": "3b6439929a1ea02a6a0d7ac1ec7fb1de5ee869fb19339c65730fb703a0b46c5e",
     "verification/test-index.csv": "cb4d751f24bcd173439074243fff0a7f2eac483a081d37326229fb852094f69d"
   },
   "verified_utc": "2026-12-23T03:16:52+00:00"

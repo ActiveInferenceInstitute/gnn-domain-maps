@@ -1,10 +1,11 @@
 {
   "code_files": {
-    "map_study/__init__.py": "12cfd565f25f73303d1118d6ef51c20824c7dba3e1fe4ccfdeeb72cf9eb344a1",
+    "map_study/__init__.py": "4861230a4b04276044818d2ed5ae70bfe9c2c1632d0f18e16e6d68af81379626",
     "map_study/core.py": "4614d230d40f3af1540b5104bae11970a3ffe125eb8fdb1090a291807d78edb8",
-    "map_study/study.py": "e55b928a181f70a09cb8f074a500ebc2872e221cd51e49898002bc255febfeda",
+    "map_study/study.py": "d96c2546ab228bb4c1b7abad939dd5597c7349a7424870013d6903be2e1029be",
     "run.sh": "87e6dc786b83480c9e3cb7a0c6e8f9011f947e1c5d796ecf355049e866dc290f",
     "tests/test_core.py": "fe46d55e54c8098843ab69a537587237568e8e6a951a9801c2abd4849fd61afb",
+    "tests/test_publication.py": "a0b3da7a5c3e1c05b00799277b77a16dceaa7e27bb70d517fc7151361a826b17",
     "tests/test_study.py": "3082b4ceaac42d4f0839317aee9dce037716e42e156a6d283ad75d003e92dc64"
   },
   "created_by": "map_study.study",
@@ -22,12 +23,12 @@
       "sha256": "69a037f7ab3bd967910ccacb7a9aaea2876dcd8fc81852af8dd10092077a570f"
     },
     "protocol.json": {
-      "bytes": 3114,
-      "sha256": "4ae40eb3f2b6354ce05ec2107bfacba98b140035180a534b93b3eb7741b96f24"
+      "bytes": 3122,
+      "sha256": "0a0cad4411aaf7db8dcf3eadf6689b9ffe435ed3f27afed21103275adb871964"
     },
     "report.md": {
-      "bytes": 2078,
-      "sha256": "81c857447df54f47cc83b05a94d8fd6b66c2f88784984a9af5e82535334e0ef0"
+      "bytes": 2082,
+      "sha256": "5d5ea4daad07ef507ab88efb3c764a40f40496ae50c6c0b9a9643b561022f6bc"
     }
   },
   "schema": "maps-manifest/v1"
