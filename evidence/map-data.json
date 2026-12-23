@@ -1,0 +1,1150 @@
+{
+  "development_regions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "held_out_regions": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "horizon_days": 30,
+  "note": "latent_activity and true_state/audit truth are evaluator-only in the protocol narrative; policies see events and snapshot features only",
+  "regions": [
+    {
+      "col": 0,
+      "events": [
+        {
+          "day": 25,
+          "feature_id": 2,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        },
+        {
+          "day": 25,
+          "feature_id": 3,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        }
+      ],
+      "features": [
+        {
+          "feature_id": 0,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 1,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 2,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 3,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 4,
+          "mismatch": 0,
+          "snapshot_state": 0,
+          "true_state": 0
+        },
+        {
+          "feature_id": 5,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        }
+      ],
+      "future_edits_next_interval": 4,
+      "last_observed_day": 18,
+      "latent_activity": 3,
+      "region_id": 0,
+      "row": 0,
+      "split": "development"
+    },
+    {
+      "col": 1,
+      "events": [
+        {
+          "day": 11,
+          "feature_id": 4,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 14,
+          "feature_id": 4,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 21,
+          "feature_id": 5,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        },
+        {
+          "day": 23,
+          "feature_id": 2,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        }
+      ],
+      "features": [
+        {
+          "feature_id": 0,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 1,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 2,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 3,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 4,
+          "mismatch": 0,
+          "snapshot_state": 1,
+          "true_state": 1
+        },
+        {
+          "feature_id": 5,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        }
+      ],
+      "future_edits_next_interval": 3,
+      "last_observed_day": 5,
+      "latent_activity": 3,
+      "region_id": 1,
+      "row": 0,
+      "split": "development"
+    },
+    {
+      "col": 2,
+      "events": [
+        {
+          "day": 5,
+          "feature_id": 1,
+          "import_id": "import_C_3",
+          "source": "import",
+          "to_state": 1
+        },
+        {
+          "day": 5,
+          "feature_id": 5,
+          "import_id": "import_C_3",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 7,
+          "feature_id": 3,
+          "import_id": "import_C_3",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 8,
+          "feature_id": 2,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 18,
+          "feature_id": 3,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 21,
+          "feature_id": 3,
+          "import_id": "import_C_3",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 22,
+          "feature_id": 3,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 26,
+          "feature_id": 1,
+          "import_id": "import_C_3",
+          "source": "import",
+          "to_state": 1
+        }
+      ],
+      "features": [
+        {
+          "feature_id": 0,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 1,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 2,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 3,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 4,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 5,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        }
+      ],
+      "future_edits_next_interval": 4,
+      "last_observed_day": 5,
+      "latent_activity": 4,
+      "region_id": 2,
+      "row": 0,
+      "split": "development"
+    },
+    {
+      "col": 0,
+      "events": [
+        {
+          "day": 11,
+          "feature_id": 2,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 11,
+          "feature_id": 5,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 14,
+          "feature_id": 5,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 17,
+          "feature_id": 1,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 21,
+          "feature_id": 2,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 22,
+          "feature_id": 5,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 27,
+          "feature_id": 2,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        }
+      ],
+      "features": [
+        {
+          "feature_id": 0,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 1,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 2,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 3,
+          "mismatch": 0,
+          "snapshot_state": 0,
+          "true_state": 0
+        },
+        {
+          "feature_id": 4,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 5,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        }
+      ],
+      "future_edits_next_interval": 6,
+      "last_observed_day": 8,
+      "latent_activity": 6,
+      "region_id": 3,
+      "row": 1,
+      "split": "development"
+    },
+    {
+      "col": 1,
+      "events": [
+        {
+          "day": 1,
+          "feature_id": 0,
+          "import_id": "import_A_4",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 2,
+          "feature_id": 3,
+          "import_id": "import_B_3",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 9,
+          "feature_id": 3,
+          "import_id": "import_B_3",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 11,
+          "feature_id": 5,
+          "import_id": "import_B_3",
+          "source": "import",
+          "to_state": 1
+        },
+        {
+          "day": 17,
+          "feature_id": 0,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        },
+        {
+          "day": 20,
+          "feature_id": 0,
+          "import_id": "import_A_4",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 20,
+          "feature_id": 5,
+          "import_id": "import_B_3",
+          "source": "import",
+          "to_state": 1
+        },
+        {
+          "day": 21,
+          "feature_id": 1,
+          "import_id": "import_A_4",
+          "source": "import",
+          "to_state": 1
+        },
+        {
+          "day": 21,
+          "feature_id": 4,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        },
+        {
+          "day": 23,
+          "feature_id": 2,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 28,
+          "feature_id": 1,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        },
+        {
+          "day": 28,
+          "feature_id": 3,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 28,
+          "feature_id": 4,
+          "import_id": "import_A_4",
+          "source": "import",
+          "to_state": 1
+        },
+        {
+          "day": 29,
+          "feature_id": 0,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        },
+        {
+          "day": 29,
+          "feature_id": 2,
+          "import_id": "import_A_4",
+          "source": "import",
+          "to_state": 0
+        }
+      ],
+      "features": [
+        {
+          "feature_id": 0,
+          "mismatch": 0,
+          "snapshot_state": 0,
+          "true_state": 0
+        },
+        {
+          "feature_id": 1,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 2,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 3,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 4,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 5,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        }
+      ],
+      "future_edits_next_interval": 6,
+      "last_observed_day": 17,
+      "latent_activity": 6,
+      "region_id": 4,
+      "row": 1,
+      "split": "development"
+    },
+    {
+      "col": 2,
+      "events": [
+        {
+          "day": 4,
+          "feature_id": 1,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        },
+        {
+          "day": 11,
+          "feature_id": 5,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 12,
+          "feature_id": 0,
+          "import_id": "import_B_2",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 14,
+          "feature_id": 4,
+          "import_id": "import_C_3",
+          "source": "import",
+          "to_state": 1
+        },
+        {
+          "day": 15,
+          "feature_id": 5,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 17,
+          "feature_id": 3,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 17,
+          "feature_id": 5,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 19,
+          "feature_id": 5,
+          "import_id": "import_C_3",
+          "source": "import",
+          "to_state": 1
+        },
+        {
+          "day": 20,
+          "feature_id": 4,
+          "import_id": "import_C_3",
+          "source": "import",
+          "to_state": 1
+        },
+        {
+          "day": 25,
+          "feature_id": 0,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 25,
+          "feature_id": 3,
+          "import_id": "import_C_3",
+          "source": "import",
+          "to_state": 0
+        }
+      ],
+      "features": [
+        {
+          "feature_id": 0,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 1,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 2,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 3,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 4,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 5,
+          "mismatch": 0,
+          "snapshot_state": 1,
+          "true_state": 1
+        }
+      ],
+      "future_edits_next_interval": 6,
+      "last_observed_day": 4,
+      "latent_activity": 5,
+      "region_id": 5,
+      "row": 1,
+      "split": "development"
+    },
+    {
+      "col": 0,
+      "events": [
+        {
+          "day": 3,
+          "feature_id": 5,
+          "import_id": "import_A_4",
+          "source": "import",
+          "to_state": 1
+        },
+        {
+          "day": 26,
+          "feature_id": 1,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 27,
+          "feature_id": 4,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 28,
+          "feature_id": 1,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        }
+      ],
+      "features": [
+        {
+          "feature_id": 0,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 1,
+          "mismatch": 0,
+          "snapshot_state": 1,
+          "true_state": 1
+        },
+        {
+          "feature_id": 2,
+          "mismatch": 0,
+          "snapshot_state": 1,
+          "true_state": 1
+        },
+        {
+          "feature_id": 3,
+          "mismatch": 0,
+          "snapshot_state": 1,
+          "true_state": 1
+        },
+        {
+          "feature_id": 4,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 5,
+          "mismatch": 0,
+          "snapshot_state": 1,
+          "true_state": 1
+        }
+      ],
+      "future_edits_next_interval": 2,
+      "last_observed_day": 25,
+      "latent_activity": 2,
+      "region_id": 6,
+      "row": 2,
+      "split": "held_out"
+    },
+    {
+      "col": 1,
+      "events": [
+        {
+          "day": 27,
+          "feature_id": 3,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        },
+        {
+          "day": 27,
+          "feature_id": 4,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 28,
+          "feature_id": 1,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        }
+      ],
+      "features": [
+        {
+          "feature_id": 0,
+          "mismatch": 0,
+          "snapshot_state": 0,
+          "true_state": 0
+        },
+        {
+          "feature_id": 1,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 2,
+          "mismatch": 0,
+          "snapshot_state": 0,
+          "true_state": 0
+        },
+        {
+          "feature_id": 3,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 4,
+          "mismatch": 0,
+          "snapshot_state": 1,
+          "true_state": 1
+        },
+        {
+          "feature_id": 5,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        }
+      ],
+      "future_edits_next_interval": 3,
+      "last_observed_day": 26,
+      "latent_activity": 3,
+      "region_id": 7,
+      "row": 2,
+      "split": "held_out"
+    },
+    {
+      "col": 2,
+      "events": [
+        {
+          "day": 15,
+          "feature_id": 2,
+          "import_id": "import_A_2",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 21,
+          "feature_id": 4,
+          "import_id": "import_A_2",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 27,
+          "feature_id": 4,
+          "import_id": "import_A_2",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 27,
+          "feature_id": 5,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 28,
+          "feature_id": 0,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 30,
+          "feature_id": 5,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        }
+      ],
+      "features": [
+        {
+          "feature_id": 0,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 1,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 2,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 3,
+          "mismatch": 0,
+          "snapshot_state": 1,
+          "true_state": 1
+        },
+        {
+          "feature_id": 4,
+          "mismatch": 0,
+          "snapshot_state": 0,
+          "true_state": 0
+        },
+        {
+          "feature_id": 5,
+          "mismatch": 0,
+          "snapshot_state": 1,
+          "true_state": 1
+        }
+      ],
+      "future_edits_next_interval": 3,
+      "last_observed_day": 5,
+      "latent_activity": 3,
+      "region_id": 8,
+      "row": 2,
+      "split": "held_out"
+    },
+    {
+      "col": 0,
+      "events": [
+        {
+          "day": 3,
+          "feature_id": 4,
+          "import_id": "import_B_2",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 10,
+          "feature_id": 0,
+          "import_id": "import_B_2",
+          "source": "import",
+          "to_state": 1
+        },
+        {
+          "day": 11,
+          "feature_id": 3,
+          "import_id": "import_A_4",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 19,
+          "feature_id": 2,
+          "import_id": "import_A_4",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 23,
+          "feature_id": 5,
+          "import_id": "import_A_4",
+          "source": "import",
+          "to_state": 1
+        },
+        {
+          "day": 24,
+          "feature_id": 1,
+          "import_id": "import_A_4",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 24,
+          "feature_id": 2,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 25,
+          "feature_id": 4,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        },
+        {
+          "day": 29,
+          "feature_id": 4,
+          "import_id": "import_B_2",
+          "source": "import",
+          "to_state": 0
+        },
+        {
+          "day": 30,
+          "feature_id": 4,
+          "import_id": "import_A_4",
+          "source": "import",
+          "to_state": 0
+        }
+      ],
+      "features": [
+        {
+          "feature_id": 0,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 1,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 2,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 3,
+          "mismatch": 0,
+          "snapshot_state": 0,
+          "true_state": 0
+        },
+        {
+          "feature_id": 4,
+          "mismatch": 0,
+          "snapshot_state": 0,
+          "true_state": 0
+        },
+        {
+          "feature_id": 5,
+          "mismatch": 0,
+          "snapshot_state": 1,
+          "true_state": 1
+        }
+      ],
+      "future_edits_next_interval": 3,
+      "last_observed_day": 23,
+      "latent_activity": 2,
+      "region_id": 9,
+      "row": 3,
+      "split": "held_out"
+    },
+    {
+      "col": 1,
+      "events": [
+        {
+          "day": 25,
+          "feature_id": 4,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        },
+        {
+          "day": 25,
+          "feature_id": 5,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        },
+        {
+          "day": 26,
+          "feature_id": 1,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        },
+        {
+          "day": 30,
+          "feature_id": 0,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 30,
+          "feature_id": 0,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        }
+      ],
+      "features": [
+        {
+          "feature_id": 0,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 1,
+          "mismatch": 0,
+          "snapshot_state": 0,
+          "true_state": 0
+        },
+        {
+          "feature_id": 2,
+          "mismatch": 0,
+          "snapshot_state": 0,
+          "true_state": 0
+        },
+        {
+          "feature_id": 3,
+          "mismatch": 0,
+          "snapshot_state": 1,
+          "true_state": 1
+        },
+        {
+          "feature_id": 4,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 5,
+          "mismatch": 0,
+          "snapshot_state": 0,
+          "true_state": 0
+        }
+      ],
+      "future_edits_next_interval": 6,
+      "last_observed_day": 24,
+      "latent_activity": 5,
+      "region_id": 10,
+      "row": 3,
+      "split": "held_out"
+    },
+    {
+      "col": 2,
+      "events": [
+        {
+          "day": 10,
+          "feature_id": 4,
+          "import_id": null,
+          "source": "local",
+          "to_state": 1
+        },
+        {
+          "day": 28,
+          "feature_id": 1,
+          "import_id": null,
+          "source": "local",
+          "to_state": 0
+        }
+      ],
+      "features": [
+        {
+          "feature_id": 0,
+          "mismatch": 0,
+          "snapshot_state": 1,
+          "true_state": 1
+        },
+        {
+          "feature_id": 1,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 2,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        },
+        {
+          "feature_id": 3,
+          "mismatch": 1,
+          "snapshot_state": 0,
+          "true_state": 1
+        },
+        {
+          "feature_id": 4,
+          "mismatch": 0,
+          "snapshot_state": 1,
+          "true_state": 1
+        },
+        {
+          "feature_id": 5,
+          "mismatch": 1,
+          "snapshot_state": 1,
+          "true_state": 0
+        }
+      ],
+      "future_edits_next_interval": 2,
+      "last_observed_day": 2,
+      "latent_activity": 1,
+      "region_id": 11,
+      "row": 3,
+      "split": "held_out"
+    }
+  ],
+  "schema": "map-pilot-data/v1"
+}

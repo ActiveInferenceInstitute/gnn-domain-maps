@@ -1,0 +1,13 @@
+test_audit_policies_respect_budget_and_accounting (test_core.MapsCoreTests.test_audit_policies_respect_budget_and_accounting) ... ok
+test_dedup_counts_on_map (test_core.MapsCoreTests.test_dedup_counts_on_map) ... ok
+test_import_duplication_identification (test_core.MapsCoreTests.test_import_duplication_identification) ... ok
+test_map_pinned_and_region_disjoint (test_core.MapsCoreTests.test_map_pinned_and_region_disjoint) ... ok
+test_policy_score_ordering (test_core.MapsCoreTests.test_policy_score_ordering) ... ok
+test_prediction_baselines_and_all_policies (test_core.MapsCoreTests.test_prediction_baselines_and_all_policies) ... ok
+test_generate_and_verify_evidence (test_study.MapsStudyTests.test_generate_and_verify_evidence) ... ok
+test_protocol_declares_disjoint_split_and_synthetic_boundary (test_study.MapsStudyTests.test_protocol_declares_disjoint_split_and_synthetic_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.008s
+
+OK

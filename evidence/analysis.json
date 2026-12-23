@@ -1,0 +1,183 @@
+{
+  "audit_mission": {
+    "all_regions": {
+      "equal_budget_hours": true,
+      "policies": {
+        "oldest_first": {
+          "budget_hours": 5,
+          "corrected_features": 23,
+          "corrected_per_survey_hour": 4.6,
+          "initial_feature_error": 48,
+          "picked_corrected": [
+            4,
+            5,
+            5,
+            3,
+            6
+          ],
+          "picked_regions": [
+            11,
+            5,
+            1,
+            8,
+            2
+          ],
+          "remaining_feature_error": 25
+        },
+        "recent_edit_density": {
+          "budget_hours": 5,
+          "corrected_features": 24,
+          "corrected_per_survey_hour": 4.8,
+          "initial_feature_error": 48,
+          "picked_corrected": [
+            5,
+            5,
+            3,
+            6,
+            5
+          ],
+          "picked_regions": [
+            4,
+            5,
+            9,
+            2,
+            3
+          ],
+          "remaining_feature_error": 24
+        },
+        "uncertainty": {
+          "budget_hours": 5,
+          "corrected_features": 24,
+          "corrected_per_survey_hour": 4.8,
+          "initial_feature_error": 48,
+          "picked_corrected": [
+            5,
+            5,
+            3,
+            6,
+            5
+          ],
+          "picked_regions": [
+            5,
+            3,
+            8,
+            2,
+            1
+          ],
+          "remaining_feature_error": 24
+        }
+      }
+    },
+    "held_out_regions": {
+      "equal_budget_hours": true,
+      "policies": {
+        "oldest_first": {
+          "budget_hours": 3,
+          "corrected_features": 10,
+          "corrected_per_survey_hour": 3.333333333,
+          "initial_feature_error": 17,
+          "picked_corrected": [
+            4,
+            3,
+            3
+          ],
+          "picked_regions": [
+            11,
+            8,
+            9
+          ],
+          "remaining_feature_error": 7
+        },
+        "recent_edit_density": {
+          "budget_hours": 3,
+          "corrected_features": 8,
+          "corrected_per_survey_hour": 2.666666667,
+          "initial_feature_error": 17,
+          "picked_corrected": [
+            3,
+            3,
+            2
+          ],
+          "picked_regions": [
+            9,
+            8,
+            10
+          ],
+          "remaining_feature_error": 9
+        },
+        "uncertainty": {
+          "budget_hours": 3,
+          "corrected_features": 9,
+          "corrected_per_survey_hour": 3.0,
+          "initial_feature_error": 17,
+          "picked_corrected": [
+            3,
+            4,
+            2
+          ],
+          "picked_regions": [
+            8,
+            11,
+            10
+          ],
+          "remaining_feature_error": 8
+        }
+      }
+    }
+  },
+  "gate_checks": {
+    "audit_accounting_closed": true,
+    "audit_baseline_replayed": true,
+    "audit_rows": 6,
+    "dedup_evidence_beats_raw_edits": true,
+    "duplicate_import_events_excluded": 22,
+    "equal_survey_hours_per_universe": true,
+    "import_duplication_identified": true,
+    "pilot_gate_satisfied": true,
+    "prediction_baselines_computed": true,
+    "region_split_disjoint": true,
+    "regions_with_duplicate_imports": 5,
+    "total_feature_mismatches": 48
+  },
+  "known_duplicate_consensus_check": {
+    "duplicate_import_events_excluded": 3,
+    "import_markers": 1,
+    "imports_with_duplicates": 1,
+    "independent_evidence": 2,
+    "known_shared_import_repeats": true,
+    "local_events": 1,
+    "raw_events": 5,
+    "spurious_consensus": true
+  },
+  "prediction_held_out": {
+    "actual_future_edits_total": 19,
+    "dedup_independent_evidence": {
+      "mae": 0.833333333,
+      "predictions": [
+        4.0,
+        3.0,
+        4.0,
+        4.0,
+        5.0,
+        2.0
+      ],
+      "spearman": 0.655825836
+    },
+    "n_regions": 6,
+    "raw_edit_count": {
+      "mae": 2.166666667,
+      "predictions": [
+        4.0,
+        3.0,
+        6.0,
+        10.0,
+        5.0,
+        2.0
+      ],
+      "spearman": 0.52463139
+    },
+    "split": "held_out"
+  },
+  "schema": "maps-pilot-analysis/v1",
+  "unit_of_analysis": "synthetic 12-region map with region-disjoint development/held-out split and equal survey-hour policies"
+}

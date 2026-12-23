@@ -1,0 +1,124 @@
+{
+  "title": "Collaborative maps and spatial memory: which part of a map needs another observation?",
+  "question": "Which part of a map needs another observation?",
+  "slug": "maps",
+  "category": "Spatial knowledge",
+  "headlines": [
+    "Gate passes: region split disjoint; import duplication identified",
+    "Audit mission (initial hidden feature error 48 all regions / 17 held-out):",
+    "Held-out future-edit prediction (19 actual future edits over 6 regions):"
+  ],
+  "design": {
+    "data": "Pinned synthetic 12-region grid (4×3), 6 features per region, 30-day edit Timestamped edit events per region: local edits plus import events carrying",
+    "mechanism": "Infer feature persistence, coverage gaps and source dependence from timestamped edits and independent simulated audits. Revisit, reconcile or defer. Prefer accurate coverage per survey-hour.",
+    "comparison": "Compare oldest-first, recent-edit density and uncertainty sampling. Predict future edits in held-out regions. Separately score feature error against an independently audited or simulated map.",
+    "gate": "Proceed once duplication by common imports can be identified and a region-disjoint split plus audit baseline can be replayed. Defer physical accuracy claims where only edit history is available."
+  },
+  "gate_lines": [
+    "audit_accounting_closed: True",
+    "audit_baseline_replayed: True",
+    "audit_rows: 6",
+    "dedup_evidence_beats_raw_edits: True",
+    "duplicate_import_events_excluded: 22",
+    "equal_survey_hours_per_universe: True",
+    "import_duplication_identified: True"
+  ],
+  "footer": "Publish a map of uncertainty and observation age. Repeated imports can create spurious consensus. A later edit informs a model of editing, while physical accuracy needs independent checks.",
+  "alt": "Graphical abstract. Which part of a map needs another observation?. Gate passes: region split disjoint; import duplication identified Audit mission (initial hidden feature error 48 all regions / 17 held-out): Held-out future-edit prediction (19 actual future edits over 6 regions):. Scope: Publish a map of uncertainty and observation age. Repeated imports can create spurious consensus. A later edit informs a model of editing, while physical accuracy needs independent checks.",
+  "primary": {
+    "heading": "Audit mission (equal survey hours; corrected features and remaining hidden feature error)",
+    "header": [
+      "Universe",
+      "Policy",
+      "Budget hours",
+      "Initial error",
+      "Corrected",
+      "Remaining",
+      "Corrected/hour",
+      "Picked regions"
+    ],
+    "rows": [
+      [
+        "all_regions",
+        "oldest_first",
+        "5",
+        "48",
+        "23",
+        "25",
+        "4.60",
+        "[11, 5, 1, 8, 2]"
+      ],
+      [
+        "all_regions",
+        "recent_edit_density",
+        "5",
+        "48",
+        "24",
+        "24",
+        "4.80",
+        "[4, 5, 9, 2, 3]"
+      ],
+      [
+        "all_regions",
+        "uncertainty",
+        "5",
+        "48",
+        "24",
+        "24",
+        "4.80",
+        "[5, 3, 8, 2, 1]"
+      ],
+      [
+        "held_out_regions",
+        "oldest_first",
+        "3",
+        "17",
+        "10",
+        "7",
+        "3.33",
+        "[11, 8, 9]"
+      ],
+      [
+        "held_out_regions",
+        "recent_edit_density",
+        "3",
+        "17",
+        "8",
+        "9",
+        "2.67",
+        "[9, 8, 10]"
+      ],
+      [
+        "held_out_regions",
+        "uncertainty",
+        "3",
+        "17",
+        "9",
+        "8",
+        "3.00",
+        "[8, 11, 10]"
+      ]
+    ]
+  },
+  "secondary": {
+    "heading": "Future-edit prediction on held-out regions",
+    "header": [
+      "Predictor",
+      "MAE",
+      "Spearman"
+    ],
+    "rows": [
+      [
+        "raw_edit_count",
+        "2.167",
+        "0.525"
+      ],
+      [
+        "dedup_independent_evidence",
+        "0.833",
+        "0.656"
+      ]
+    ]
+  },
+  "short": "maps"
+}

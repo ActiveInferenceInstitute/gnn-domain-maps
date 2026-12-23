@@ -1,0 +1,260 @@
+[
+  {
+    "budget_hours": 5,
+    "corrected_features": 23,
+    "corrected_per_survey_hour": 4.6,
+    "initial_feature_error": 48,
+    "picks": [
+      {
+        "corrected_features": 4,
+        "dedup_evidence": 2,
+        "hour": 1,
+        "raw_edits": 2,
+        "region_id": 11,
+        "region_staleness_days": 28
+      },
+      {
+        "corrected_features": 5,
+        "dedup_evidence": 8,
+        "hour": 2,
+        "raw_edits": 11,
+        "region_id": 5,
+        "region_staleness_days": 26
+      },
+      {
+        "corrected_features": 5,
+        "dedup_evidence": 4,
+        "hour": 3,
+        "raw_edits": 4,
+        "region_id": 1,
+        "region_staleness_days": 25
+      },
+      {
+        "corrected_features": 3,
+        "dedup_evidence": 4,
+        "hour": 4,
+        "raw_edits": 6,
+        "region_id": 8,
+        "region_staleness_days": 25
+      },
+      {
+        "corrected_features": 6,
+        "dedup_evidence": 4,
+        "hour": 5,
+        "raw_edits": 8,
+        "region_id": 2,
+        "region_staleness_days": 25
+      }
+    ],
+    "policy": "oldest_first",
+    "remaining_feature_error": 25,
+    "universe": "all_regions"
+  },
+  {
+    "budget_hours": 3,
+    "corrected_features": 10,
+    "corrected_per_survey_hour": 3.333333333,
+    "initial_feature_error": 17,
+    "picks": [
+      {
+        "corrected_features": 4,
+        "dedup_evidence": 2,
+        "hour": 1,
+        "raw_edits": 2,
+        "region_id": 11,
+        "region_staleness_days": 28
+      },
+      {
+        "corrected_features": 3,
+        "dedup_evidence": 4,
+        "hour": 2,
+        "raw_edits": 6,
+        "region_id": 8,
+        "region_staleness_days": 25
+      },
+      {
+        "corrected_features": 3,
+        "dedup_evidence": 4,
+        "hour": 3,
+        "raw_edits": 10,
+        "region_id": 9,
+        "region_staleness_days": 7
+      }
+    ],
+    "policy": "oldest_first",
+    "remaining_feature_error": 7,
+    "universe": "held_out_regions"
+  },
+  {
+    "budget_hours": 5,
+    "corrected_features": 24,
+    "corrected_per_survey_hour": 4.8,
+    "initial_feature_error": 48,
+    "picks": [
+      {
+        "corrected_features": 5,
+        "dedup_evidence": 8,
+        "hour": 1,
+        "raw_edits": 15,
+        "region_id": 4,
+        "region_staleness_days": 13
+      },
+      {
+        "corrected_features": 5,
+        "dedup_evidence": 8,
+        "hour": 2,
+        "raw_edits": 11,
+        "region_id": 5,
+        "region_staleness_days": 26
+      },
+      {
+        "corrected_features": 3,
+        "dedup_evidence": 4,
+        "hour": 3,
+        "raw_edits": 10,
+        "region_id": 9,
+        "region_staleness_days": 7
+      },
+      {
+        "corrected_features": 6,
+        "dedup_evidence": 4,
+        "hour": 4,
+        "raw_edits": 8,
+        "region_id": 2,
+        "region_staleness_days": 25
+      },
+      {
+        "corrected_features": 5,
+        "dedup_evidence": 7,
+        "hour": 5,
+        "raw_edits": 7,
+        "region_id": 3,
+        "region_staleness_days": 22
+      }
+    ],
+    "policy": "recent_edit_density",
+    "remaining_feature_error": 24,
+    "universe": "all_regions"
+  },
+  {
+    "budget_hours": 3,
+    "corrected_features": 8,
+    "corrected_per_survey_hour": 2.666666667,
+    "initial_feature_error": 17,
+    "picks": [
+      {
+        "corrected_features": 3,
+        "dedup_evidence": 4,
+        "hour": 1,
+        "raw_edits": 10,
+        "region_id": 9,
+        "region_staleness_days": 7
+      },
+      {
+        "corrected_features": 3,
+        "dedup_evidence": 4,
+        "hour": 2,
+        "raw_edits": 6,
+        "region_id": 8,
+        "region_staleness_days": 25
+      },
+      {
+        "corrected_features": 2,
+        "dedup_evidence": 5,
+        "hour": 3,
+        "raw_edits": 5,
+        "region_id": 10,
+        "region_staleness_days": 6
+      }
+    ],
+    "policy": "recent_edit_density",
+    "remaining_feature_error": 9,
+    "universe": "held_out_regions"
+  },
+  {
+    "budget_hours": 5,
+    "corrected_features": 24,
+    "corrected_per_survey_hour": 4.8,
+    "initial_feature_error": 48,
+    "picks": [
+      {
+        "corrected_features": 5,
+        "dedup_evidence": 8,
+        "hour": 1,
+        "raw_edits": 11,
+        "region_id": 5,
+        "region_staleness_days": 26
+      },
+      {
+        "corrected_features": 5,
+        "dedup_evidence": 7,
+        "hour": 2,
+        "raw_edits": 7,
+        "region_id": 3,
+        "region_staleness_days": 22
+      },
+      {
+        "corrected_features": 3,
+        "dedup_evidence": 4,
+        "hour": 3,
+        "raw_edits": 6,
+        "region_id": 8,
+        "region_staleness_days": 25
+      },
+      {
+        "corrected_features": 6,
+        "dedup_evidence": 4,
+        "hour": 4,
+        "raw_edits": 8,
+        "region_id": 2,
+        "region_staleness_days": 25
+      },
+      {
+        "corrected_features": 5,
+        "dedup_evidence": 4,
+        "hour": 5,
+        "raw_edits": 4,
+        "region_id": 1,
+        "region_staleness_days": 25
+      }
+    ],
+    "policy": "uncertainty",
+    "remaining_feature_error": 24,
+    "universe": "all_regions"
+  },
+  {
+    "budget_hours": 3,
+    "corrected_features": 9,
+    "corrected_per_survey_hour": 3.0,
+    "initial_feature_error": 17,
+    "picks": [
+      {
+        "corrected_features": 3,
+        "dedup_evidence": 4,
+        "hour": 1,
+        "raw_edits": 6,
+        "region_id": 8,
+        "region_staleness_days": 25
+      },
+      {
+        "corrected_features": 4,
+        "dedup_evidence": 2,
+        "hour": 2,
+        "raw_edits": 2,
+        "region_id": 11,
+        "region_staleness_days": 28
+      },
+      {
+        "corrected_features": 2,
+        "dedup_evidence": 5,
+        "hour": 3,
+        "raw_edits": 5,
+        "region_id": 10,
+        "region_staleness_days": 6
+      }
+    ],
+    "policy": "uncertainty",
+    "remaining_feature_error": 8,
+    "universe": "held_out_regions"
+  }
+]

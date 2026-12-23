@@ -1,0 +1,57 @@
+{
+  "comparison": {
+    "audit_mission": "equal survey hours per policy; score corrected features and remaining feature error against hidden audit truth",
+    "future_edit_prediction": "held-out region predictors raw_edit_count vs dedup_independent_evidence scored by MAE and Spearman rank correlation against future_edits_next_interval"
+  },
+  "date": "2026-12-22",
+  "gate_checks": "region-disjoint split, import duplication identified, audit baseline with equal survey hours replays, and prediction baselines are computed; deterministic evidence replay.",
+  "limitations": [
+    "Synthetic 12-region grid, 6 features per region and 30-day edit window; no OpenStreetMap extract, history interval or contributor records were downloaded.",
+    "Audit truth and future edit counts come from a synthetic process, not field survey or independent map audit.",
+    "One survey hour audits a whole region; no travel cost, partial feature observation or editor behavior model.",
+    "Repeated imports model source dependence only; physical accuracy remains deferred without an independent audit source."
+  ],
+  "observation_model": {
+    "dedup_evidence": "local event count + distinct import_id count per region",
+    "hidden_truth": "true_state per feature and future_edits_next_interval evaluated by a separate synthetic audit layer",
+    "import_rule": "repeated events sharing one import_id are copies of one source snapshot, not independent observations",
+    "map_state": "snapshot_state per feature plus timestamped edit events (local edits and imports with import_id)"
+  },
+  "pinned_map": {
+    "development_regions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "features_per_region": 6,
+    "held_out_regions": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "horizon_days": 30,
+    "osm_note": "No OpenStreetMap extract or history interval was downloaded; this is a disclosed synthetic pinned edit-history and audit-truth fixture with named import markers.",
+    "regions": 12,
+    "seed_base": 22000,
+    "split_rule": "region-disjoint: development regions 0-5, held-out regions 6-11"
+  },
+  "release_boundary": "Local exploratory synthetic map-edit/audit pilot only. No remote writes, publication, merge or deposit. No physical map-accuracy claim; repeated imports can create spurious consensus and a later edit only informs a model of editing.",
+  "schema": "maps-pilot-protocol/v1",
+  "study": "Deferred Study 22: Collaborative maps and spatial memory",
+  "survey_policies": {
+    "budgets": {
+      "all_regions": 5,
+      "held_out_regions": 3,
+      "unit": "one survey hour audits one region and resolves its current feature mismatches"
+    },
+    "oldest_first": "choose unaudited region with maximum HORIZON_DAYS - last_observed_day (tie: fewer raw edits, lower region id)",
+    "recent_edit_density": "choose unaudited region with maximum raw event count (tie: staleness, lower region id)",
+    "uncertainty": "choose unaudited region maximizing staleness * estimated change risk (0.04 + 0.03*dedup_evidence_count) (tie: staleness, lower region id)"
+  }
+}
