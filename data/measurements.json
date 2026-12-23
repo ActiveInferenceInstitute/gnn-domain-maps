@@ -1661,7 +1661,7 @@
     "mission-results.json": "69a037f7ab3bd967910ccacb7a9aaea2876dcd8fc81852af8dd10092077a570f",
     "protocol.json": "0a0cad4411aaf7db8dcf3eadf6689b9ffe435ed3f27afed21103275adb871964"
   },
-  "evidence_manifest_sha256": "3a54bb9e7dc6c083f8f23bc4b67a4b3d5737bfa34ecaf30612f38d032bec7f83",
+  "evidence_manifest_sha256": "82fd1d78b3e6ad9c7a23ba745e686ad6278b4efb6df0cf4a0b469e0a7a146e80",
   "study": 22,
   "title": "Collaborative maps and spatial memory"
 }

@@ -1,9 +1,9 @@
 {
   "evidence_files_checked": 5,
-  "manifest_sha256": "3a54bb9e7dc6c083f8f23bc4b67a4b3d5737bfa34ecaf30612f38d032bec7f83",
+  "manifest_sha256": "82fd1d78b3e6ad9c7a23ba745e686ad6278b4efb6df0cf4a0b469e0a7a146e80",
   "ok": true,
   "replayed_files": 5
 }
-real 0.06
+real 0.15
 user 0.00
 sys 0.00

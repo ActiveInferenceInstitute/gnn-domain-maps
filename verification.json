@@ -20,17 +20,17 @@
       "report.md": "5d5ea4daad07ef507ab88efb3c764a40f40496ae50c6c0b9a9643b561022f6bc"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "3a54bb9e7dc6c083f8f23bc4b67a4b3d5737bfa34ecaf30612f38d032bec7f83",
+    "manifest_sha256": "82fd1d78b3e6ad9c7a23ba745e686ad6278b4efb6df0cf4a0b469e0a7a146e80",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 5,
       "log": "verification/replay.log",
-      "log_sha256": "97d9281b38d9f959da33831f83d9bf1c2320817f473d9fab0aeb62bf44ca0461",
+      "log_sha256": "2b80fd1d10df8c644f1e4190dcf14c89c72b98941ede60a1bc952e873ee1a8f6",
       "ok": true,
       "replayed_files": 5
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "3b6439929a1ea02a6a0d7ac1ec7fb1de5ee869fb19339c65730fb703a0b46c5e"
+    "study_run_log_sha256": "a3cda006dccb130503d760841e1c0d2137c6614bf9a4d98ce8392e57fa4d597b"
   },
   "gate_checks": {
     "audit_accounting_closed": true,
@@ -82,8 +82,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "916902f1a5979909575df645e4912ca52df6751e0a92b18d55cb39e19fc48517",
-    "verification/replay.log": "97d9281b38d9f959da33831f83d9bf1c2320817f473d9fab0aeb62bf44ca0461",
-    "verification/study.log": "3b6439929a1ea02a6a0d7ac1ec7fb1de5ee869fb19339c65730fb703a0b46c5e",
+    "verification/replay.log": "2b80fd1d10df8c644f1e4190dcf14c89c72b98941ede60a1bc952e873ee1a8f6",
+    "verification/study.log": "a3cda006dccb130503d760841e1c0d2137c6614bf9a4d98ce8392e57fa4d597b",
     "verification/test-index.csv": "cb4d751f24bcd173439074243fff0a7f2eac483a081d37326229fb852094f69d"
   },
   "verified_utc": "2026-12-23T03:16:52+00:00"
