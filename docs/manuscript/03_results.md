@@ -2,7 +2,7 @@
 
 Primary evidence is shown in [@fig:results], secondary comparison in [@fig:sensitivity] and gate verification in [@fig:checks].
 
-Local exploratory synthetic map-edit/audit pilot for Deferred Study 22. No remote write or public release occurred.
+Local exploratory synthetic map-edit/audit pilot for GNN Research Study 22. No remote write or public release occurred.
 
 ## Gate checks
 

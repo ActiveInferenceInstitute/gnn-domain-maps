@@ -1,6 +1,6 @@
 # Collaborative maps and spatial memory pilot
 
-Local exploratory synthetic map-edit/audit pilot for Deferred Study 22. No remote write or public release occurred.
+Local exploratory synthetic map-edit/audit pilot for GNN Research Study 22. No remote write or public release occurred.
 
 ## Gate checks
 

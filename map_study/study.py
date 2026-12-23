@@ -49,7 +49,7 @@ def sha256_file(path: Path) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "maps-pilot-protocol/v1",
-        "study": "Deferred Study 22: Collaborative maps and spatial memory",
+        "study": "GNN Research Study 22: Collaborative maps and spatial memory",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic map-edit/audit pilot only. No remote writes, publication, merge or deposit. No physical map-accuracy claim; repeated imports can create spurious consensus and a later edit only informs a model of editing.",
         "pinned_map": {
@@ -87,7 +87,7 @@ def collect_protocol() -> dict[str, Any]:
             "Synthetic 12-region grid, 6 features per region and 30-day edit window; no OpenStreetMap extract, history interval or contributor records were downloaded.",
             "Audit truth and future edit counts come from a synthetic process, not field survey or independent map audit.",
             "One survey hour audits a whole region; no travel cost, partial feature observation or editor behavior model.",
-            "Repeated imports model source dependence only; physical accuracy remains deferred without an independent audit source.",
+            "Repeated imports model source dependence only; physical accuracy Remains out of scope without an independent audit source.",
         ],
     }
 
@@ -169,7 +169,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Collaborative maps and spatial memory pilot",
         "",
-        "Local exploratory synthetic map-edit/audit pilot for Deferred Study 22. No remote write or public release occurred.",
+        "Local exploratory synthetic map-edit/audit pilot for GNN Research Study 22. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",
