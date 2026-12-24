@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.collaborative-maps-spatial-memory",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.collaborative-maps-spatial-memory"
+  },
   "alt": "Graphical abstract. Which part of a map needs another observation?. Gate passes: region split disjoint; import duplication identified Audit mission (initial hidden feature error 48 all regions / 17 held-out): Held-out future-edit prediction (19 actual future edits over 6 regions):. Scope: Publish a map of uncertainty and observation age. Repeated imports can create spurious consensus. A later edit informs a model of editing, while physical accuracy needs independent checks.",
   "category": "Spatial knowledge",
   "components": {
